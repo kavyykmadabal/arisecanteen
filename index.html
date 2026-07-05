@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart Canteen Management System — Ashfaq Hyder C S</title>
+<meta name="description" content="A modern web platform that digitizes campus food ordering with role-based dashboards, real-time order management, Firebase authentication, and a responsive user experience.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Sora:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="noise-overlay"></div>
+<div class="cursor-glow" id="cursorGlow"></div>
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<div class="loader" id="loader">
+  <div class="loader-mark">
+    <span>S</span><span>C</span><span>M</span><span>S</span>
+  </div>
+  <div class="loader-bar"><div class="loader-fill" id="loaderFill"></div></div>
+</div>
+
+<nav class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="#top" class="nav-logo"><span class="dot"></span>SCMS</a>
+    <div class="nav-links">
+      <a href="#features">Features</a>
+      <a href="#workflow">Workflow</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#stack">Stack</a>
+      <a href="#about">About</a>
+      <a href="#roadmap">Roadmap</a>
+    </div>
+    <a href="https://github.com/" target="_blank" class="nav-cta magnetic">
+      <i class="fa-brands fa-github"></i> GitHub
+    </a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero" id="top">
+  <div class="hero-bg">
+    <canvas id="particleCanvas"></canvas>
+    <div class="mesh-gradient"></div>
+    <div class="grid-overlay"></div>
+    <div class="light-ray ray1"></div>
+    <div class="light-ray ray2"></div>
+    <div class="blob blob-a"></div>
+    <div class="blob blob-b"></div>
+    <div class="blob blob-c"></div>
+    <div class="floating-icon icon-1"><i class="fa-solid fa-bowl-food"></i></div>
+    <div class="floating-icon icon-2"><i class="fa-solid fa-mug-hot"></i></div>
+    <div class="floating-icon icon-3"><i class="fa-solid fa-receipt"></i></div>
+    <div class="floating-icon icon-4"><i class="fa-solid fa-bell"></i></div>
+    <div class="floating-icon icon-5"><i class="fa-solid fa-utensils"></i></div>
+  </div>
+
+  <div class="hero-content">
+    <div class="eyebrow reveal-up"><span class="pulse-dot"></span>Campus Tech · Full-Stack Web Platform</div>
+    <h1 class="hero-title">
+      <span class="line" data-line="1">Smart Canteen</span>
+      <span class="line" data-line="2">Management</span>
+      <span class="line gradient-text" data-line="3">System<span class="type-cursor">|</span></span>
+    </h1>
+    <p class="hero-subtitle reveal-up">
+      A modern web platform that digitizes campus food ordering with role-based dashboards,
+      real-time order management, Firebase authentication, and a responsive user experience.
+    </p>
+    <div class="hero-actions reveal-up">
+      <a href="#gallery" class="btn btn-primary magnetic"><span>View Project</span><i class="fa-solid fa-arrow-right"></i></a>
+      <a href="#" class="btn btn-glass magnetic"><span>Live Demo</span><i class="fa-solid fa-play"></i></a>
+      <a href="https://github.com/" target="_blank" class="btn btn-outline magnetic"><i class="fa-brands fa-github"></i><span>GitHub</span></a>
+    </div>
+  </div>
+
+  <div class="scroll-cue">
+    <span>Scroll</span>
+    <div class="scroll-cue-line"></div>
+  </div>
+</header>
+
+<!-- STATS -->
+<section class="stats-section">
+  <div class="stats-grid">
+    <div class="stat-card reveal">
+      <div class="stat-number" data-count="3">0</div>
+      <div class="stat-label">User Roles</div>
+    </div>
+    <div class="stat-card reveal">
+      <div class="stat-number" data-count="100" data-suffix="%">0</div>
+      <div class="stat-label">Responsive</div>
+    </div>
+    <div class="stat-card reveal">
+      <div class="stat-icon"><i class="fa-solid fa-fire"></i></div>
+      <div class="stat-label">Firebase Powered</div>
+    </div>
+    <div class="stat-card reveal">
+      <div class="stat-icon"><i class="fa-solid fa-bolt"></i></div>
+      <div class="stat-label">Real-time Database</div>
+    </div>
+    <div class="stat-card reveal">
+      <div class="stat-icon"><i class="fa-solid fa-key"></i></div>
+      <div class="stat-label">Authentication</div>
+    </div>
+    <div class="stat-card reveal">
+      <div class="stat-icon"><i class="fa-solid fa-user-shield"></i></div>
+      <div class="stat-label">Role Based Access</div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="section" id="features">
+  <div class="section-head">
+    <span class="section-eyebrow reveal">// Features</span>
+    <h2 class="section-title reveal">Everything the canteen needs, in one system</h2>
+    <p class="section-desc reveal">Three roles, one live pipeline — from the moment an order is placed to the moment it's picked up.</p>
+  </div>
+
+  <div class="feature-grid">
+    <div class="feature-card glass-card reveal" style="--accent:#22C55E">
+      <div class="feature-icon"><i class="fa-solid fa-user-graduate"></i></div>
+      <h3>Student Module</h3>
+      <p>Browse the live menu, place orders in seconds, and track status without leaving the queue mentally.</p>
+      <div class="feature-more">
+        <ul><li>Live menu with availability</li><li>Order history &amp; status tracking</li><li>Instant order confirmation</li></ul>
+      </div>
+    </div>
+    <div class="feature-card glass-card reveal" style="--accent:#06B6D4">
+      <div class="feature-icon"><i class="fa-solid fa-kitchen-set"></i></div>
+      <h3>Staff Module</h3>
+      <p>A focused kitchen dashboard that turns incoming orders into a clear, prioritized prep queue.</p>
+      <div class="feature-more">
+        <ul><li>Real-time incoming order feed</li><li>One-tap status updates</li><li>Prep-time visibility</li></ul>
+      </div>
+    </div>
+    <div class="feature-card glass-card reveal" style="--accent:#8B5CF6">
+      <div class="feature-icon"><i class="fa-solid fa-user-shield"></i></div>
+      <h3>Admin Module</h3>
+      <p>Full oversight of menu, staff, and order flow — the control room behind the counter.</p>
+      <div class="feature-more">
+        <ul><li>Menu &amp; pricing control</li><li>User &amp; role management</li><li>Order analytics overview</li></ul>
+      </div>
+    </div>
+    <div class="feature-card glass-card reveal" style="--accent:#22C55E">
+      <div class="feature-icon"><i class="fa-solid fa-tower-broadcast"></i></div>
+      <h3>Realtime Ordering</h3>
+      <p>Every order syncs instantly across student, staff, and admin views — no refresh, no delay.</p>
+      <div class="feature-more">
+        <ul><li>Firebase Realtime Database</li><li>Live status propagation</li><li>Zero manual refresh</li></ul>
+      </div>
+    </div>
+    <div class="feature-card glass-card reveal" style="--accent:#06B6D4">
+      <div class="feature-icon"><i class="fa-solid fa-lock"></i></div>
+      <h3>Authentication</h3>
+      <p>Secure sign-in built on Firebase Auth, gating each dashboard behind the right role.</p>
+      <div class="feature-more">
+        <ul><li>Email &amp; password auth</li><li>Session persistence</li><li>Role-aware redirects</li></ul>
+      </div>
+    </div>
+    <div class="feature-card glass-card reveal" style="--accent:#8B5CF6">
+      <div class="feature-icon"><i class="fa-solid fa-server"></i></div>
+      <h3>Firebase Backend</h3>
+      <p>A serverless backend that handles data, auth, and hosting without maintaining infrastructure.</p>
+      <div class="feature-more">
+        <ul><li>No server maintenance</li><li>Scales with campus load</li><li>Fast iteration cycles</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WORKFLOW -->
+<section class="section" id="workflow">
+  <div class="section-head">
+    <span class="section-eyebrow reveal">// Workflow</span>
+    <h2 class="section-title reveal">From tap to tray, tracked the whole way</h2>
+    <p class="section-desc reveal">One order moves through seven checkpoints — every one of them visible in real time.</p>
+  </div>
+
+  <div class="timeline">
+    <div class="timeline-line"></div>
+    <div class="timeline-step reveal" data-step="01">
+      <div class="timeline-icon"><i class="fa-solid fa-user"></i></div>
+      <h4>Student</h4><p>Opens the app and browses today's menu.</p>
+    </div>
+    <div class="timeline-step reveal" data-step="02">
+      <div class="timeline-icon"><i class="fa-solid fa-cart-shopping"></i></div>
+      <h4>Place Order</h4><p>Selects items and confirms the order.</p>
+    </div>
+    <div class="timeline-step reveal" data-step="03">
+      <div class="timeline-icon"><i class="fa-solid fa-database"></i></div>
+      <h4>Firebase Database</h4><p>Order is written and synced instantly.</p>
+    </div>
+    <div class="timeline-step reveal" data-step="04">
+      <div class="timeline-icon"><i class="fa-solid fa-desktop"></i></div>
+      <h4>Staff Dashboard</h4><p>Kitchen sees the order the moment it lands.</p>
+    </div>
+    <div class="timeline-step reveal" data-step="05">
+      <div class="timeline-icon"><i class="fa-solid fa-fire-burner"></i></div>
+      <h4>Food Preparation</h4><p>Staff marks the order in progress.</p>
+    </div>
+    <div class="timeline-step reveal" data-step="06">
+      <div class="timeline-icon"><i class="fa-solid fa-circle-check"></i></div>
+      <h4>Order Ready</h4><p>Status flips, student is notified live.</p>
+    </div>
+    <div class="timeline-step reveal" data-step="07">
+      <div class="timeline-icon"><i class="fa-solid fa-bag-shopping"></i></div>
+      <h4>Student Pickup</h4><p>Order collected — no line, no guesswork.</p>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="section" id="gallery">
+  <div class="section-head">
+    <span class="section-eyebrow reveal">// Screens</span>
+    <h2 class="section-title reveal">A look inside the system</h2>
+    <p class="section-desc reveal">Five screens, three roles, one continuous experience.</p>
+  </div>
+
+  <div class="gallery-grid">
+    <div class="gallery-item reveal" data-caption="Login" style="--g1:#22C55E;--g2:#06B6D4">
+      <div class="laptop-frame"><div class="laptop-screen"><i class="fa-solid fa-right-to-bracket"></i><span>Login</span></div></div>
+      <p class="gallery-caption">Login</p>
+    </div>
+    <div class="gallery-item reveal" data-caption="Student Dashboard" style="--g1:#06B6D4;--g2:#8B5CF6">
+      <div class="laptop-frame"><div class="laptop-screen"><i class="fa-solid fa-table-cells-large"></i><span>Student Dashboard</span></div></div>
+      <p class="gallery-caption">Student Dashboard</p>
+    </div>
+    <div class="gallery-item reveal" data-caption="Order Page" style="--g1:#8B5CF6;--g2:#22C55E">
+      <div class="laptop-frame"><div class="laptop-screen"><i class="fa-solid fa-utensils"></i><span>Order Page</span></div></div>
+      <p class="gallery-caption">Order Page</p>
+    </div>
+    <div class="gallery-item reveal" data-caption="Staff Dashboard" style="--g1:#22C55E;--g2:#8B5CF6">
+      <div class="laptop-frame"><div class="laptop-screen"><i class="fa-solid fa-kitchen-set"></i><span>Staff Dashboard</span></div></div>
+      <p class="gallery-caption">Staff Dashboard</p>
+    </div>
+    <div class="gallery-item reveal" data-caption="Admin Dashboard" style="--g1:#06B6D4;--g2:#22C55E">
+      <div class="laptop-frame"><div class="laptop-screen"><i class="fa-solid fa-chart-line"></i><span>Admin Dashboard</span></div></div>
+      <p class="gallery-caption">Admin Dashboard</p>
+    </div>
+  </div>
+</section>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox">
+  <div class="lightbox-inner">
+    <button class="lightbox-close" id="lightboxClose"><i class="fa-solid fa-xmark"></i></button>
+    <div class="lightbox-screen" id="lightboxScreen"></div>
+    <p id="lightboxCaption"></p>
+  </div>
+</div>
+
+<!-- TECH STACK -->
+<section class="section" id="stack">
+  <div class="section-head">
+    <span class="section-eyebrow reveal">// Tech Stack</span>
+    <h2 class="section-title reveal">Built on a lean, dependable stack</h2>
+    <p class="section-desc reveal">No heavy frameworks — just the fundamentals, executed cleanly.</p>
+  </div>
+
+  <div class="tech-grid">
+    <div class="tech-card reveal"><i class="fa-brands fa-html5"></i><span>HTML</span></div>
+    <div class="tech-card reveal"><i class="fa-brands fa-css3-alt"></i><span>CSS</span></div>
+    <div class="tech-card reveal"><i class="fa-brands fa-js"></i><span>JavaScript</span></div>
+    <div class="tech-card reveal"><i class="fa-solid fa-fire"></i><span>Firebase</span></div>
+    <div class="tech-card reveal"><i class="fa-solid fa-key"></i><span>Firebase Auth</span></div>
+    <div class="tech-card reveal"><i class="fa-solid fa-bolt"></i><span>Realtime DB</span></div>
+    <div class="tech-card reveal"><i class="fa-solid fa-mobile-screen"></i><span>Responsive Design</span></div>
+  </div>
+</section>
+
+<!-- OBJECTIVES -->
+<section class="section">
+  <div class="section-head">
+    <span class="section-eyebrow reveal">// Objectives</span>
+    <h2 class="section-title reveal">What this project set out to fix</h2>
+  </div>
+  <div class="objective-grid">
+    <div class="objective-card reveal float-card"><i class="fa-solid fa-hourglass-half"></i><h4>Reduce waiting time</h4><p>Cut the physical queue by moving ordering online.</p></div>
+    <div class="objective-card reveal float-card"><i class="fa-solid fa-file-invoice"></i><h4>Digitize ordering</h4><p>Replace paper tokens with a tracked digital flow.</p></div>
+    <div class="objective-card reveal float-card"><i class="fa-solid fa-user-shield"></i><h4>Role-based access</h4><p>Give each user exactly the view their job needs.</p></div>
+    <div class="objective-card reveal float-card"><i class="fa-solid fa-tower-broadcast"></i><h4>Realtime management</h4><p>Keep every dashboard in sync the instant data changes.</p></div>
+    <div class="objective-card reveal float-card"><i class="fa-solid fa-face-smile"></i><h4>Better student experience</h4><p>Turn lunch break from a wait into a walk-up.</p></div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+  <div class="about-wrap">
+    <div class="about-text">
+      <span class="section-eyebrow reveal">// About the Project</span>
+      <h2 class="section-title reveal">Why this exists</h2>
+      <p class="reveal">College canteens run on paper tokens and long lines. Between classes, students lose real time
+      standing in a queue that a database could manage in milliseconds. This project set out to replace that
+      queue with a system that already knows what's cooking.</p>
+      <p class="reveal">The build centers on three roles — student, staff, and admin — each with a dashboard scoped
+      to what they actually need to do. Firebase Authentication gates access by role, and the Realtime Database
+      keeps every screen in sync the instant an order changes state, so there's no polling and no stale data.</p>
+      <p class="reveal">The hardest part wasn't any single feature — it was keeping three simultaneous views of the
+      same order consistent without a dedicated backend server. Structuring the database so reads stayed cheap
+      and writes stayed atomic shaped most of the early decisions, and it's the part of the project that taught
+      the most about real system design.</p>
+    </div>
+    <div class="about-visual reveal">
+      <div class="orbit-ring"></div>
+      <div class="orbit-ring ring2"></div>
+      <div class="orbit-core"><i class="fa-solid fa-bowl-food"></i></div>
+    </div>
+  </div>
+</section>
+
+<!-- ROADMAP -->
+<section class="section" id="roadmap">
+  <div class="section-head">
+    <span class="section-eyebrow reveal">// Roadmap</span>
+    <h2 class="section-title reveal">Where it goes from here</h2>
+  </div>
+  <div class="roadmap-timeline">
+    <div class="roadmap-item reveal"><div class="roadmap-dot"></div><i class="fa-solid fa-credit-card"></i><h4>Online Payments</h4><p>UPI and card checkout at order time.</p></div>
+    <div class="roadmap-item reveal"><div class="roadmap-dot"></div><i class="fa-solid fa-brain"></i><h4>AI Demand Prediction</h4><p>Forecast busy hours and popular items.</p></div>
+    <div class="roadmap-item reveal"><div class="roadmap-dot"></div><i class="fa-solid fa-qrcode"></i><h4>QR Ordering</h4><p>Scan-to-order at the counter itself.</p></div>
+    <div class="roadmap-item reveal"><div class="roadmap-dot"></div><i class="fa-solid fa-bell"></i><h4>Push Notifications</h4><p>Order-ready alerts without opening the app.</p></div>
+    <div class="roadmap-item reveal"><div class="roadmap-dot"></div><i class="fa-solid fa-mobile-screen-button"></i><h4>Mobile App</h4><p>A native companion for students on the move.</p></div>
+    <div class="roadmap-item reveal"><div class="roadmap-dot"></div><i class="fa-solid fa-chart-pie"></i><h4>Analytics Dashboard</h4><p>Sales and traffic insight for admins.</p></div>
+  </div>
+</section>
+
+<!-- LEARNING OUTCOMES -->
+<section class="section">
+  <div class="section-head">
+    <span class="section-eyebrow reveal">// Learning Outcomes</span>
+    <h2 class="section-title reveal">What building this taught me</h2>
+  </div>
+  <div class="learning-list">
+    <div class="learning-item reveal"><div class="learning-check"><i class="fa-solid fa-check"></i></div><span>Role Based Architecture</span></div>
+    <div class="learning-item reveal"><div class="learning-check"><i class="fa-solid fa-check"></i></div><span>Authentication</span></div>
+    <div class="learning-item reveal"><div class="learning-check"><i class="fa-solid fa-check"></i></div><span>Realtime Database</span></div>
+    <div class="learning-item reveal"><div class="learning-check"><i class="fa-solid fa-check"></i></div><span>Frontend Architecture</span></div>
+    <div class="learning-item reveal"><div class="learning-check"><i class="fa-solid fa-check"></i></div><span>UI Design</span></div>
+    <div class="learning-item reveal"><div class="learning-check"><i class="fa-solid fa-check"></i></div><span>System Design</span></div>
+  </div>
+</section>
+
+<!-- GITHUB -->
+<section class="section">
+  <div class="github-card reveal">
+    <div class="github-glow"></div>
+    <div class="github-top">
+      <i class="fa-brands fa-github"></i>
+      <div>
+        <h3>smart-canteen-management-system</h3>
+        <p>Digitizing campus food ordering, end to end.</p>
+      </div>
+    </div>
+    <div class="github-stats">
+      <div><i class="fa-solid fa-star"></i><span>Stars</span></div>
+      <div><i class="fa-solid fa-code-fork"></i><span>Forks</span></div>
+      <div><i class="fa-solid fa-circle-dot"></i><span>Active</span></div>
+    </div>
+    <a href="https://github.com/" target="_blank" class="btn btn-primary magnetic"><span>View Repository</span><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+  <div class="cta-glow"></div>
+  <h2 class="reveal">Ready to explore the future of<br>campus food ordering?</h2>
+  <div class="cta-actions reveal">
+    <a href="https://github.com/" target="_blank" class="btn btn-primary magnetic"><i class="fa-brands fa-github"></i><span>GitHub</span></a>
+    <a href="#" class="btn btn-glass magnetic"><span>Live Demo</span><i class="fa-solid fa-play"></i></a>
+    <a href="#footer" class="btn btn-outline magnetic"><span>Contact</span><i class="fa-solid fa-envelope"></i></a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer" id="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <span class="nav-logo"><span class="dot"></span>SCMS</span>
+      <p>Smart Canteen Management System</p>
+    </div>
+    <div class="footer-meta">
+      <p>Designed &amp; built by <strong>Ashfaq Hyder C S</strong></p>
+      <a href="https://github.com/" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a>
+      <p class="footer-stack">Made with HTML · CSS · JavaScript · Firebase</p>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
